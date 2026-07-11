@@ -1,0 +1,96 @@
+/* Design Tokens - Auto-generated */
+/* Do not edit directly - modify tokens.json instead */
+
+/* === PRIMITIVES === */
+:root {
+  --primitive-color-charcoal-700: #453626;
+  --primitive-color-charcoal-800: #2B2219;
+  --primitive-color-charcoal-900: #1E1812;
+  --primitive-color-charcoal-950: #15110D;
+  --primitive-color-cream-100: #F3EADA;
+  --primitive-color-cream-300: #D9C8AC;
+  --primitive-color-cream-500: #A99674;
+  --primitive-color-ruby-300: #E2707D;
+  --primitive-color-ruby-500: #C42A3B;
+  --primitive-color-ruby-700: #7A1620;
+  --primitive-color-ruby-900: #3C0A0F;
+  --primitive-color-amber-300: #EFC777;
+  --primitive-color-amber-500: #D89B3C;
+  --primitive-color-amber-700: #8A5D1E;
+  --primitive-color-amber-900: #432B0D;
+  --primitive-color-sapphire-300: #6E9DBE;
+  --primitive-color-sapphire-500: #2C5C82;
+  --primitive-color-sapphire-700: #183A54;
+  --primitive-color-sapphire-900: #0B1E2C;
+  --primitive-color-verdigris-300: #6FAE9A;
+  --primitive-color-verdigris-500: #2F6E5C;
+  --primitive-color-verdigris-700: #1A3E33;
+  --primitive-color-verdigris-900: #0D211B;
+  --primitive-color-gold-400: #D9B25C;
+  --primitive-color-gold-500: #B4903F;
+  --primitive-color-gold-600: #8C6A28;
+  --primitive-font-display: var(--font-playfair), 'Playfair Display', Georgia, serif;
+  --primitive-font-sans: var(--font-inter), Inter, system-ui, sans-serif;
+  --primitive-font-mono: var(--font-jetbrains), 'JetBrains Mono', 'SF Mono', monospace;
+  --primitive-motion-duration-micro: 200ms;
+  --primitive-motion-duration-base: 420ms;
+  --primitive-motion-duration-reveal: 1.2s;
+  --primitive-motion-duration-glint: 2.4s;
+  --primitive-motion-ease-out-quiet: cubic-bezier(0.19, 1, 0.22, 1);
+  --primitive-motion-ease-glass: cubic-bezier(0.4, 0, 0.2, 1);
+  --primitive-tracking-display: -0.01em;
+  --primitive-tracking-label: 0.22em;
+}
+
+/* === SEMANTIC === */
+:root {
+  --background: #15110D;
+  --foreground: #F3EADA;
+  --card: #1E1812;
+  --card-foreground: #F3EADA;
+  --popover: #1E1812;
+  --popover-foreground: #F3EADA;
+  --primary: #F3EADA;
+  --primary-foreground: #15110D;
+  --secondary: #1E1812;
+  --secondary-foreground: #F3EADA;
+  --muted: #1E1812;
+  --muted-foreground: #A99674;
+  --accent: #2B2219;
+  --accent-foreground: #F3EADA;
+  --destructive: #7A1620;
+  --border: #2B2219;
+  --input: #2B2219;
+  --ring: #D9B25C;
+  --radius: 0.25rem;
+  --ruby: #C42A3B;
+  --amber: #D89B3C;
+  --sapphire: #2C5C82;
+  --verdigris: #2F6E5C;
+  --gold-lead: #D9B25C;
+  --surface-line: #2B2219;
+  --type-display: var(--font-playfair), 'Playfair Display', Georgia, serif;
+  --type-body: var(--font-inter), Inter, system-ui, sans-serif;
+  --type-label: var(--font-jetbrains), 'JetBrains Mono', 'SF Mono', monospace;
+  --ease-reveal: cubic-bezier(0.19, 1, 0.22, 1);
+  --ease-glass: cubic-bezier(0.4, 0, 0.2, 1);
+  --duration-micro: 200ms;
+  --duration-base: 420ms;
+  --duration-reveal: 1.2s;
+  --tracking-display: -0.01em;
+  --tracking-label: 0.22em;
+}
+
+/* === COMPONENTS === */
+:root {
+  --hero-title-size: clamp(2.75rem, 8vw, 6rem);
+  --hero-title-leading: 1.04;
+  --hero-kicker-size: 0.72rem;
+  --hero-scrim: linear-gradient(180deg, rgba(21,17,13,0.55) 0%, rgba(21,17,13,0.25) 40%, rgba(21,17,13,0.85) 100%);
+  --button-primary-bg: #D9B25C;
+  --button-primary-fg: #15110D;
+  --button-primary-hover-bg: #C42A3B;
+  --button-primary-hover-fg: #F3EADA;
+  --button-ghost-border: #453626;
+  --button-ghost-hover-border: #D9B25C;
+}
