@@ -1,0 +1,12 @@
+:HL["/santa-maria-vodice-v6/_next/static/chunks/0wvq3ohjaw8z9.css","style"]
+:HL["/santa-maria-vodice-v6/_next/static/media/2a65768255d6b625-s.p.3u4lli0-axodc.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/santa-maria-vodice-v6/_next/static/media/70bc3e132a0a741e-s.p.3t6q91iet4nsy.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/santa-maria-vodice-v6/_next/static/media/70e3db2de7f94926-s.p.39pl-v7c3qrze.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/santa-maria-vodice-v6/_next/static/media/83afe278b6a6bb3c-s.p.2bn3s6zvc0dyp.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["https://images.unsplash.com/photo-1775626822315-10b54337033b","image"]
+:HL["https://images.unsplash.com/photo-1723883077281-85d8c2d4e5fc","image"]
+:HL["https://images.unsplash.com/photo-1636405189493-181ecf851006","image"]
+:HL["https://images.unsplash.com/photo-1590234229790-b210b3dcd422","image"]
+:HL["https://images.unsplash.com/photo-1568376794508-ae52c6ab3929","image"]
+:HL["https://images.unsplash.com/photo-1607018244619-dab6235709dd","image"]
+0:{"tree":{"name":"","param":null,"prefetchHints":16,"slots":{"children":{"name":"__PAGE__","param":null,"prefetchHints":0,"slots":null}}},"staleTime":300,"buildId":"dFovvbatUSdKNg1HQ9nTS"}

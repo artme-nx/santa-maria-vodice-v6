@@ -1,0 +1,2 @@
+:HL["/santa-maria-vodice-v6/_next/static/chunks/0wvq3ohjaw8z9.css","style"]
+0:{"tree":{"name":"","param":null,"prefetchHints":16,"slots":{"children":{"name":"/_not-found","param":null,"prefetchHints":0,"slots":{"children":{"name":"__PAGE__","param":null,"prefetchHints":0,"slots":null}}}}},"staleTime":300,"buildId":"dFovvbatUSdKNg1HQ9nTS"}
